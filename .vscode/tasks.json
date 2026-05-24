@@ -1,0 +1,17 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build & Deploy",
+            "type": "shell",
+            "command": "dotnet build -c Release",
+            "postResponses": [
+                {
+                    "type": "shell",
+                    "command": "copy /Y bin\\Release\\net6.0\\MeuModMoonSharp.dll \"C:\\Caminho\\Para\\Seu\\Jogo\\Mods\\\""
+                }
+            ],
+            "problemMatcher": "$msCompile"
+        }
+    ]
+}
